@@ -1,24 +1,30 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <title>Emissor</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>App Mensagens 2025</title>
+  <link rel="stylesheet" href="/style.css" />
 </head>
 
 <body>
-  
-  <h1>📤 Emissor</h1>
-  <input type="text" id="mensagem" placeholder="Digite a mensagem">
-  <button onclick="enviar()">Enviar</button>
-
-  <h2>📥 Receptor</h2>
-  <ol id="mensagens"></ol>
+  <div class="panel">
+    <h1>📤 Envie sua mensagem</h1>
+    <div class="input-wrap">
+      <input type="text" id="mensagem" placeholder="Digite a mensagem" />
+      <button onclick="enviar()">Enviar</button>
+    </div>
+    <h2>📥 Mensagens</h2>
+    <ol>
+      <li id="mensagens"></li>
+    </ol>
+    <a href="/">
+      <h2>Página Inicial</h2>
+    </a>
+  </div>
 
   <script src="/js/script.js"></script>
-
 </body>
 
 </html>
