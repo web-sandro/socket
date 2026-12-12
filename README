@@ -14,3 +14,14 @@ socket-app/
 │   └── receptor.ejs
 ├── public/
 │   └── style.css
+
+npm install
+npm start
+
+node src/server.js
+
+Se quiser trabalhar com reinicialização automática durante o desenvolvimento, use:
+
+bash
+npm install --save-dev nodemon
+npm run dev
